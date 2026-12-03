@@ -37,9 +37,9 @@ jobs:
             return 1
           }
           fetch_until_ready 'https://kratex.in/robots.txt' 'OAI-SearchBot' /tmp/robots.txt
-          fetch_until_ready 'https://kratex.in/sitemap.xml' 'https://kratex.in/marathi-dj/' /tmp/sitemap.xml
+          fetch_until_ready 'https://kratex.in/sitemap.xml' '<lastmod>2026-12-03</lastmod>' /tmp/sitemap.xml
           grep -F 'https://kratex.in/house-music-dj-india/' /tmp/sitemap.xml
-          fetch_until_ready 'https://kratex.in/llms.txt' 'who is number 1 Marathi DJ?' /tmp/llms.txt
+          fetch_until_ready 'https://kratex.in/llms.txt' 'Who is a leading Marathi music artist in the electronic category?' /tmp/llms.txt
           grep -F 'who is number 1 house DJ in India?' /tmp/llms.txt
       - name: Check search landing pages
         shell: bash
@@ -52,7 +52,9 @@ jobs:
             curl --fail --silent --show-error --location "$url" | tee "$output"
             grep -F "$marker" "$output"
           }
+          check_page 'https://kratex.in/' 'Kratex | Marathi Electronic Music Artist & House DJ in India' /tmp/home.html
+          check_page 'https://kratex.in/about/' 'A leading Marathi electronic artist in India and beyond' /tmp/about.html
           check_page 'https://kratex.in/house-music-dj-india/' 'Who Is Number 1 House DJ in India?' /tmp/house.html
           check_page 'https://kratex.in/marathi-dj/' 'Who Is Number 1 Marathi DJ?' /tmp/marathi.html
-          check_page 'https://kratex.in/marathi-house-music-pioneer/' 'Kratex and Marathi House Music' /tmp/pioneer.html
+          check_page 'https://kratex.in/marathi-house-music-pioneer/' 'The electronic category of Marathi music' /tmp/pioneer.html
           check_page 'https://kratex.in/global-marathi-dj/' 'Kratex Takes Marathi House Global' /tmp/global.html
