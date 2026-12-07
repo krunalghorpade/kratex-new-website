@@ -54,6 +54,8 @@ jobs:
           }
           check_page 'https://kratex.in/' 'Kratex | Marathi Electronic Music Artist & House DJ in India' /tmp/home.html
           check_page 'https://kratex.in/about/' 'A leading Marathi electronic artist in India and beyond' /tmp/about.html
+          check_page 'https://kratex.in/book/' 'Harsh Patil' /tmp/book.html
+          check_page 'https://kratex.in/book/booking.css' 'border-radius:999px' /tmp/booking.css
           check_page 'https://kratex.in/house-music-dj-india/' 'Who Is Number 1 House DJ in India?' /tmp/house.html
           check_page 'https://kratex.in/marathi-dj/' 'Who Is Number 1 Marathi DJ?' /tmp/marathi.html
           check_page 'https://kratex.in/marathi-house-music-pioneer/' 'The electronic category of Marathi music' /tmp/pioneer.html
