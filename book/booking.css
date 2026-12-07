@@ -44,9 +44,17 @@ h2{font-size:clamp(64px,6vw,112px);line-height:.82;margin:26px 0 30px}
 .send-button:disabled{opacity:.55;cursor:wait}
 .send-button span{font-size:24px;line-height:1}
 .form-note{color:#aaa;line-height:1.5;margin:18px 0 0;font-size:10px}
+.booking-contacts{margin-top:58px;padding-top:28px;border-top:1px solid var(--line)}
+.booking-contacts h3{margin:0 0 12px;font-size:12px;letter-spacing:.11em}
+.booking-contacts>p{margin:0 0 26px;color:#c8c8c8;font-size:15px;line-height:1.5}
+.booking-contacts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.booking-contacts-grid>div{display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-width:0}
+.booking-contacts-grid strong{font-size:16px}
+.booking-contacts-grid strong span{display:block;margin-top:4px;color:#aaa;font-size:12px;font-weight:400}
+.booking-contacts-grid a{font-size:14px;line-height:1.4;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
 .form-message{padding:22px 24px;margin-bottom:32px;border:1px solid rgba(255,255,255,.35);font-size:17px;line-height:1.5}
 .form-message[hidden],form[hidden]{display:none}
 footer{display:flex;justify-content:space-between;gap:24px;padding:24px clamp(20px,4vw,72px);border-top:1px solid var(--line)}
 footer a{border-bottom:1px solid currentColor;padding-bottom:4px}
 @media(max-width:850px){.booking-layout{grid-template-columns:1fr}.booking-visual{min-height:62svh}.form-panel{padding:75px var(--gutter,24px) 90px}.site-header{padding:22px 24px}.visual-copy{left:24px;right:24px;bottom:70px}.visual-index{left:24px}h1{font-size:15vw}h2{font-size:clamp(58px,11vw,90px)}}
-@media(max-width:560px){.booking-visual{min-height:55svh}.site-header img{width:112px}.back-link{font-size:10px}.visual-copy{bottom:65px}.form-grid{grid-template-columns:1fr;gap:26px}.field-wide{grid-column:auto}.form-panel{padding:60px 22px 78px}.form-intro{margin-bottom:45px}h2{font-size:clamp(54px,12vw,76px)}.send-button{margin-top:40px}footer{padding:22px;flex-direction:column}}
+@media(max-width:560px){.booking-visual{min-height:55svh}.site-header img{width:112px}.back-link{font-size:10px}.visual-copy{bottom:65px}.form-grid,.booking-contacts-grid{grid-template-columns:1fr;gap:26px}.field-wide{grid-column:auto}.form-panel{padding:60px 22px 78px}.form-intro{margin-bottom:45px}h2{font-size:clamp(54px,12vw,76px)}.send-button{margin-top:40px}footer{padding:22px;flex-direction:column}}
