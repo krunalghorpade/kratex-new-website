@@ -33,6 +33,7 @@ if (!empty($_POST['company_website'])) {
 }
 
 $name = booking_line('name', 120);
+$email = booking_line('email', 254);
 $contactNumber = booking_line('contact_number', 30);
 $city = booking_line('show_city', 100);
 $showDate = booking_line('show_date', 10);
@@ -46,6 +47,7 @@ $notes = is_string($notesInput) && strlen($notesInput) <= 2000
 $date = DateTimeImmutable::createFromFormat('!Y-m-d', $showDate);
 $phoneDigits = preg_replace('/\D/', '', $contactNumber);
 $valid = strlen($name) >= 2
+    && filter_var($email, FILTER_VALIDATE_EMAIL) !== false
     && strlen($city) >= 2
     && strlen($venue) >= 2
     && preg_match('/^[+0-9 ()-]{7,30}$/D', $contactNumber) === 1
@@ -80,6 +82,7 @@ if (preg_match('/[^\x20-\x7E]/', $subject) === 1) {
 }
 $body = "New Kratex booking inquiry\n\n"
     . "Name: {$name}\n"
+    . "Email: {$email}\n"
     . "Contact number: {$contactNumber}\n"
     . "Show city: {$city}\n"
     . "Show date: {$showDate}\n"
@@ -88,7 +91,8 @@ $body = "New Kratex booking inquiry\n\n"
     . "Additional notes: " . ($notes === '' ? 'None' : "\n{$notes}") . "\n";
 $headers = [
     'From' => 'Kratex Bookings <contact@kratex.in>',
-    'Cc' => 'harsh@worldofvibes.com, contact@kratex.in',
+    'Reply-To' => $email,
+    'Cc' => 'harshpatil@worldofvibes.com, contact@kratex.in',
     'MIME-Version' => '1.0',
     'Content-Type' => 'text/plain; charset=UTF-8',
 ];
