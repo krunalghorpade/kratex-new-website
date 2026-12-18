@@ -130,3 +130,7 @@
   .about-content .carousel-container { margin-bottom: 40px; }
   .about-content > p { font-size: 18px; }
 }
+
+@media (max-width: 800px) {
+  .tour-right { display: none; }
+}
