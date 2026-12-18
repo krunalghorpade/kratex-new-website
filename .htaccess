@@ -7,3 +7,16 @@ RewriteRule ^ %1 [R=301,L]
 # Resolve .html file for extensionless URL
 RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^ %{REQUEST_URI}.html [L]
+
+# Canonical host: www -> non-www
+RewriteCond %{HTTP_HOST} ^www\.kratex\.in$ [NC]
+RewriteRule ^ https://kratex.in%{REQUEST_URI} [R=301,L]
+
+# Old pages that still earn search clicks -> closest live section
+RedirectMatch 301 ^/shows/?$ /#shows
+RedirectMatch 301 ^/merch/?$ https://shop.kratex.in/
+RedirectMatch 301 ^/music/?$ /#music
+RedirectMatch 301 ^/mumbai/?$ /house-music-dj-india/
+RedirectMatch 301 ^/pune/?$ /house-music-dj-india/
+RedirectMatch 301 ^/contact/?$ /book/
+RedirectMatch 301 ^/aai-shappath/?$ /#music
