@@ -1,0 +1,15 @@
+{
+  "snapshot_utc": "2026-12-29T13:17:41+00:00",
+  "remote_main_at_review": "b66245da7a5e246c8355b89202729b416d32bdd2",
+  "existing_file_preflight_sha256": {
+    "index.html": "9370f2771dcbccd7c1c4514d392340a152fa392699b8e7f3d0e596a34d5b7d92",
+    "style.css": "a71e02e506473ab8e18f73015128a1019ec28bcd1fd0a1717f03bd5de368b7b1",
+    "sitemap.xml": "7b08b302da51079c1f3fa773ce587d07827bed28c2950398c6ec66a08c29c041"
+  },
+  "payload_sha256": {
+    "index.html": "c9cace67c9ad46069c489772dc0aec3970cc6fe29ceeba0a01424d6f59b46c8a",
+    "style.css": "e6060652a570d1c2ff0515892687aa7038df4f7dee9a59e6183c56a80ddafc90",
+    "sitemap.xml": "4cca17318251cb7ec9531f1d6d28cf3657d45a6d1f23c748f2aba7486e0b6471",
+    "dj-sets/faktahouse-mexo-pune/index.html": "06be35213af3498483d7dd17c980991e34cc86748ace916a972226f30762af6b"
+  }
+}

@@ -1,4 +1,4 @@
 ---
 deployment:
   tasks:
-    - /bin/sh scripts/deploy-cpanel.sh
+    - /bin/sh scripts/deploy-dj-set-only.sh

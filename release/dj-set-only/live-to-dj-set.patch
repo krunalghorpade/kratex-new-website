@@ -1,0 +1,131 @@
+--- a/index.html
++++ b/index.html
+@@ -10,7 +10,7 @@
+     <meta name="author" content="Kratex">
+     <title>Kratex | Marathi House Music DJ & Producer in India</title>
+     <link rel="canonical" href="https://kratex.in/">
+-    <link rel="stylesheet" href="style.css?v=20261117d">
++    <link rel="stylesheet" href="style.css?v=20261229djset">
+     <link rel="stylesheet" href="mobile.css?v=20261117d">
+     <link rel="icon" type="image/x-icon" href="assets/icon.ico">
+     <link rel="icon" type="image/png" href="assets/icon.png">
+@@ -261,8 +261,13 @@
+                     onclick="gtag('event', 'click', {'event_category': 'Link', 'event_label': 'View_All_DJ_Sets'});" rel="noopener noreferrer">VIEW
+                     ALL ↗</a>
+             </div>
++            <p class="featured-set-link">FAKTAHOUSE AT MEXO, PUNE <a href="/dj-sets/faktahouse-mexo-pune/">EXPLORE THE KRATEX DJ SET ↗</a></p>
+             <div class="video-carousel-container">
+                 <div class="video-carousel">
++                    <a class="video-item" href="https://www.youtube.com/watch?v=U4NSWTchFtw" target="_blank" rel="noopener noreferrer" aria-label="Watch KRATEX Live at FAKTAHOUSE at Mexo, Pune on YouTube">
++                        <img src="https://i.ytimg.com/vi/U4NSWTchFtw/hqdefault.jpg" alt="Video thumbnail for KRATEX Live at FAKTAHOUSE DJ set at Mexo, Pune" loading="lazy" decoding="async" class="video-thumb">
++                        <p class="video-title">KRATEX Live at FAKTAHOUSE | Mexo, Pune | DJ Set</p>
++                    </a>
+                     <a class="video-item" href="https://www.youtube.com/watch?v=DHat4FKy52o" target="_blank" rel="noopener noreferrer">
+                         <img src="https://img.youtube.com/vi/DHat4FKy52o/hqdefault.jpg" alt="DJ Set" loading="lazy"
+                             class="video-thumb">
+--- a/style.css
++++ b/style.css
+@@ -365,6 +365,9 @@
+ .home-page .album-actions .btn-tv:hover { color: #111; }
+ .home-page #djsets, .home-page #music, .home-page #merch { padding-left: 0; padding-right: 0; }
+ .home-page #djsets .section-header, .home-page #music .section-header, .home-page #merch .section-header { margin-left: var(--gutter); margin-right: var(--gutter); }
++.home-page #djsets .featured-set-link { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 var(--gutter) 22px; font-size: clamp(12px, 1vw, 15px); font-weight: 700; line-height: 1.4; letter-spacing: -.02em; }
++.home-page #djsets .featured-set-link a { border-bottom: 1px solid currentColor; text-decoration: none; }
++.home-page #djsets .featured-set-link a:hover { color: #aaa; }
+ .home-page .video-carousel, .home-page .merch-grid { gap: 8px; padding-bottom: 0; }
+ .home-page .video-item { flex: 0 0 min(39vw, 600px); }
+ .home-page .video-thumb { aspect-ratio: 16 / 9; filter: none; }
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -2,7 +2,7 @@
+ <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+   <url>
+     <loc>https://kratex.in/</loc>
+-    <lastmod>2026-11-17</lastmod>
++    <lastmod>2026-12-29</lastmod>
+     <changefreq>weekly</changefreq>
+     <priority>1.0</priority>
+   </url>
+@@ -43,6 +43,12 @@
+     <priority>0.9</priority>
+   </url>
+   <url>
++    <loc>https://kratex.in/dj-sets/faktahouse-mexo-pune/</loc>
++    <lastmod>2026-12-29</lastmod>
++    <changefreq>monthly</changefreq>
++    <priority>0.8</priority>
++  </url>
++  <url>
+     <loc>https://kratex.in/faktahouse/</loc>
+     <lastmod>2026-09-01</lastmod>
+     <changefreq>monthly</changefreq>
+--- /dev/null
++++ b/dj-sets/faktahouse-mexo-pune/index.html
+@@ -0,0 +1,67 @@
++<!doctype html>
++<html lang="en-IN">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width,initial-scale=1">
++  <title>KRATEX Live at FAKTAHOUSE | Mexo, Pune | DJ Set</title>
++  <meta name="description" content="Watch the full KRATEX Live at FAKTAHOUSE DJ set from Mexo, Pune on Kratex’s official YouTube channel.">
++  <meta name="robots" content="index,follow,max-image-preview:large">
++  <link rel="canonical" href="https://kratex.in/dj-sets/faktahouse-mexo-pune/">
++  <link rel="icon" type="image/png" href="../../assets/icon.png">
++  <meta property="og:type" content="website">
++  <meta property="og:site_name" content="KRATEX">
++  <meta property="og:title" content="KRATEX Live at FAKTAHOUSE | Mexo, Pune | DJ Set">
++  <meta property="og:description" content="Watch the full KRATEX Live at FAKTAHOUSE DJ set from Mexo, Pune on Kratex’s official YouTube channel.">
++  <meta property="og:url" content="https://kratex.in/dj-sets/faktahouse-mexo-pune/">
++  <meta property="og:image" content="https://i.ytimg.com/vi/U4NSWTchFtw/hqdefault.jpg">
++  <meta property="og:image:alt" content="Thumbnail for KRATEX Live at FAKTAHOUSE at Mexo, Pune">
++  <meta name="twitter:card" content="summary_large_image">
++  <meta name="twitter:title" content="KRATEX Live at FAKTAHOUSE | Mexo, Pune | DJ Set">
++  <meta name="twitter:description" content="Watch the full KRATEX Live at FAKTAHOUSE DJ set from Mexo, Pune on Kratex’s official YouTube channel.">
++  <meta name="twitter:image" content="https://i.ytimg.com/vi/U4NSWTchFtw/hqdefault.jpg">
++  <style>
++    :root { color-scheme: dark; }
++    * { box-sizing: border-box; }
++    body { margin: 0; background: #050505; color: #fff; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
++    a { color: inherit; }
++    .site-nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 19px 3vw; border-bottom: 1px solid #333; }
++    .site-nav img { display: block; width: 120px; max-width: 100%; }
++    .site-nav a { font-size: 13px; font-weight: 700; text-decoration: none; }
++    .site-nav .back-link { border-bottom: 1px solid currentColor; padding-bottom: 3px; }
++    header { padding: clamp(58px, 9vw, 150px) 3vw clamp(36px, 5vw, 76px); }
++    .eyebrow, .details { font-size: clamp(12px, 1.1vw, 15px); font-weight: 700; line-height: 1.5; }
++    .eyebrow { margin: 0 0 24px; }
++    h1 { max-width: 1300px; margin: 0; font-size: clamp(48px, 9.5vw, 160px); line-height: .88; letter-spacing: -.04em; text-transform: uppercase; }
++    .lead { max-width: 920px; margin: 30px 0 0; font-size: clamp(19px, 2.3vw, 31px); line-height: 1.3; letter-spacing: -.025em; }
++    .details { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: 30px 0 0; color: #c9c9c9; }
++    .video-link { display: block; position: relative; text-decoration: none; }
++    .video-link img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
++    .video-link span { position: absolute; right: 3vw; bottom: 3vw; padding: 15px 20px; border-radius: 999px; background: #fff; color: #050505; font-size: clamp(13px, 1.2vw, 17px); font-weight: 700; letter-spacing: -.04em; }
++    .video-link:hover span, .video-link:focus-visible span { background: #ddd; }
++    .more { display: flex; flex-wrap: wrap; gap: 16px 28px; padding: 32px 3vw 70px; }
++    .more a { font-size: 14px; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
++    footer { padding: 22px 3vw; border-top: 1px solid #333; color: #aaa; font-size: 12px; font-weight: 700; }
++    @media (max-width: 600px) { .site-nav { padding: 16px 4vw; } header { padding-left: 4vw; padding-right: 4vw; } .video-link span { right: 4vw; bottom: 4vw; padding: 12px 14px; } .more { padding-left: 4vw; padding-right: 4vw; } }
++  </style>
++</head>
++<body>
++  <nav class="site-nav" aria-label="Main navigation">
++    <a href="/" aria-label="Kratex home"><img src="../../assets/logo.svg" alt="Kratex"></a>
++    <a class="back-link" href="/#djsets">ALL DJ SETS ↗</a>
++  </nav>
++  <main>
++    <header>
++      <p class="eyebrow">KRATEX / LIVE DJ SET / PUNE</p>
++      <h1>KRATEX LIVE AT FAKTAHOUSE<br>MEXO, PUNE<br>DJ SET</h1>
++      <p class="lead">Watch the full “KRATEX Live at FAKTAHOUSE | Mexo, Pune | DJ Set” video on Kratex’s official YouTube channel.</p>
++      <p class="details"><span>FAKTAHOUSE · MEXO, PUNE</span><span>VIDEO PUBLISHED 29 DECEMBER 2026</span></p>
++    </header>
++    <a class="video-link" href="https://www.youtube.com/watch?v=U4NSWTchFtw" target="_blank" rel="noopener noreferrer" aria-label="Watch the full KRATEX Live at FAKTAHOUSE DJ set at Mexo, Pune on YouTube">
++      <img src="https://i.ytimg.com/vi/U4NSWTchFtw/hqdefault.jpg" alt="Video thumbnail for KRATEX Live at FAKTAHOUSE DJ set at Mexo, Pune" width="480" height="360">
++      <span>WATCH FULL DJ SET ON YOUTUBE ↗</span>
++    </a>
++    <div class="more"><a href="/#djsets">EXPLORE MORE KRATEX DJ SETS ↗</a><a href="/faktahouse/">ABOUT FAKTAHOUSE ↗</a></div>
++  </main>
++  <footer>© KRATEX</footer>
++</body>
++</html>
