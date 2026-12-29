@@ -365,6 +365,9 @@ body.menu-open { overflow: hidden; }
 .home-page .album-actions .btn-tv:hover { color: #111; }
 .home-page #djsets, .home-page #music, .home-page #merch { padding-left: 0; padding-right: 0; }
 .home-page #djsets .section-header, .home-page #music .section-header, .home-page #merch .section-header { margin-left: var(--gutter); margin-right: var(--gutter); }
+.home-page #djsets .featured-set-link { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 var(--gutter) 22px; font-size: clamp(12px, 1vw, 15px); font-weight: 700; line-height: 1.4; letter-spacing: -.02em; }
+.home-page #djsets .featured-set-link a { border-bottom: 1px solid currentColor; text-decoration: none; }
+.home-page #djsets .featured-set-link a:hover { color: #aaa; }
 .home-page .video-carousel, .home-page .merch-grid { gap: 8px; padding-bottom: 0; }
 .home-page .video-item { flex: 0 0 min(39vw, 600px); }
 .home-page .video-thumb { aspect-ratio: 16 / 9; filter: none; }

@@ -19,6 +19,7 @@ export const publicEntries = [
   'about',
   'book',
   'faktahouse',
+  'dj-sets',
   'house-music-dj-india',
   'marathi-dj',
   'marathi-house-music-pioneer',

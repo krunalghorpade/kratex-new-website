@@ -32,13 +32,13 @@ if [ ! -f "$docroot_real/index.html" ] || ! grep -iq 'kratex' "$docroot_real/ind
   exit 1
 fi
 
-for entry in index.html style.css mobile.css script.js settings.json socials.json robots.txt sitemap.xml llms.txt .htaccess assets about book faktahouse house-music-dj-india marathi-dj marathi-house-music-pioneer global-marathi-dj; do
+for entry in index.html style.css mobile.css script.js settings.json socials.json robots.txt sitemap.xml llms.txt .htaccess assets about book faktahouse dj-sets house-music-dj-india marathi-dj marathi-house-music-pioneer global-marathi-dj; do
   if [ ! -e "$repo_root/$entry" ]; then
     echo "Missing public file: $entry" >&2
     exit 1
   fi
 done
-for entry in index.html style.css mobile.css script.js settings.json socials.json robots.txt sitemap.xml llms.txt .htaccess assets about book faktahouse house-music-dj-india marathi-dj marathi-house-music-pioneer global-marathi-dj; do
+for entry in index.html style.css mobile.css script.js settings.json socials.json robots.txt sitemap.xml llms.txt .htaccess assets about book faktahouse dj-sets house-music-dj-india marathi-dj marathi-house-music-pioneer global-marathi-dj; do
   /bin/cp -R "$repo_root/$entry" "$docroot_real/"
 done
 printf 'Published Kratex site to %s\n' "$docroot_real"
